@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creciendo Sano | Salud Infantil</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconos Lucide (Estilo amigable) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts: Nunito para un toque infantil pero legible -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+        }
+        .blob-shape {
+            position: absolute;
+            z-index: -1;
+            filter: blur(40px);
+            opacity: 0.6;
+        }
+        .kid-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .kid-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        /* Gradiente suave para el fondo */
+        .bg-gradient-kids {
+            background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%);
+        }
+    </style>
+</head>
+<body class="bg-indigo-50 text-slate-700 overflow-x-hidden">
+
+    <!-- Formas decorativas de fondo -->
+    <div class="blob-shape bg-yellow-300 w-64 h-64 rounded-full top-0 left-0 -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="blob-shape bg-blue-300 w-96 h-96 rounded-full bottom-0 right-0 translate-x-1/3 translate-y-1/3"></div>
+
+    <!-- Navegación -->
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-orange-400 p-2 rounded-full text-white">
+                        <i data-lucide="sun" class="h-6 w-6"></i>
+                    </div>
+                    <span class="font-black text-2xl text-indigo-900 tracking-tight">Creciendo<span class="text-orange-500">Sano</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-bold text-slate-500">
+                    <a href="#inicio" class="hover:text-orange-500 transition">Inicio</a>
+                    <a href="#prevencion" class="hover:text-orange-500 transition">Hábitos</a>
+                    <a href="#calculadora" class="text-white bg-indigo-500 hover:bg-indigo-600 px-5 py-2 rounded-full transition shadow-lg shadow-indigo-200">
+                        Calculadora Infantil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-20 pb-32 px-4 relative">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="bg-blue-100 text-blue-600 px-4 py-1 rounded-full text-sm font-extrabold uppercase tracking-wide mb-6 inline-block">Guía para Padres</span>
+            <h1 class="text-5xl md:text-7xl font-black text-indigo-900 mb-6 leading-tight">
+                Niños Fuertes, <br><span class="text-orange-500">Futuro Feliz</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                El sobrepeso infantil no es cuestión de estética, es salud. Aprende a crear un entorno saludable lleno de juego, color y movimiento.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#calculadora" class="group bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-2xl transition shadow-xl flex items-center justify-center gap-3 text-lg">
+                    <i data-lucide="calculator" class="group-hover:rotate-12 transition"></i> Evaluar Crecimiento
+                </a>
+                <a href="#prevencion" class="bg-white hover:bg-slate-50 text-indigo-900 border-2 border-indigo-100 font-bold py-4 px-8 rounded-2xl transition flex items-center justify-center gap-2">
+                    <i data-lucide="apple"></i> Ver Consejos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Informativa -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1ef4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Niños jugando frutas" class="rounded-3xl shadow-2xl rotate-2 hover:rotate-0 transition duration-500">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-black text-indigo-900 mb-6">¿Por qué actuar ahora?</h2>
+                    <p class="text-lg text-slate-600 mb-6">
+                        El sobrepeso en la infancia puede llevar a problemas tempranos como diabetes tipo 2, problemas articulares y baja autoestima. La buena noticia es que los niños son resilientes.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-lg text-green-600 mr-3 mt-1"><i data-lucide="check" class="w-5 h-5"></i></div>
+                            <div>
+                                <strong class="text-indigo-900">El ejemplo es clave:</strong> Los niños imitan lo que ven en casa.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-lg text-blue-600 mr-3 mt-1"><i data-lucide="check" class="w-5 h-5"></i></div>
+                            <div>
+                                <strong class="text-indigo-900">Cambios pequeños:</strong> No se trata de dietas estrictas, sino de cambiar gaseosas por agua y pantallas por parque.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULADORA PEDIÁTRICA -->
+    <section id="calculadora" class="py-24 bg-gradient-kids relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black text-white mb-4 drop-shadow-sm">Calculadora de Crecimiento</h2>
+                <p class="text-white/90 text-lg font-semibold bg-black/10 inline-block px-4 py-1 rounded-full">
+                    Herramienta orientativa para niños de 2 a 12 años
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid md:grid-cols-5 h-full">
+                    
+                    <!-- Panel de Entrada (Izquierda) -->
+                    <div class="md:col-span-2 bg-indigo-50 p-8 border-r border-indigo-100">
+                        <h3 class="text-xl font-bold text-indigo-900 mb-6 flex items-center">
+                            <i data-lucide="edit-3" class="mr-2 text-orange-500"></i> Datos del Niño/a
+                        </h3>
+                        
+                        <div class="space-y-5">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-600 mb-2">Edad (Años)</label>
+                                <input type="number" id="edad" min="2" max="12" placeholder="Ej: 8" class="w-full p-3 rounded-xl border-2 border-indigo-100 focus:border-orange-400 focus:ring-0 outline-none transition font-bold text-indigo-900">
+                                <p class="text-xs text-slate-400 mt-1 pl-1">Válido entre 2 y 12 años</p>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-bold text-slate-600 mb-2">Peso Actual (kg)</label>
+                                <input type="number" id="peso" placeholder="Ej: 28" class="w-full p-3 rounded-xl border-2 border-indigo-100 focus:border-orange-400 focus:ring-0 outline-none transition font-bold text-indigo-900">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-bold text-slate-600 mb-2">Estatura (cm)</label>
+                                <input type="number" id="talla" placeholder="Ej: 125" class="w-full p-3 rounded-xl border-2 border-indigo-100 focus:border-orange-400 focus:ring-0 outline-none transition font-bold text-indigo-900">
+                            </div>
+
+                            <button onclick="calcularInfantil()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl shadow-lg shadow-indigo-200 transition transform active:scale-95">
+                                Calcular Indicadores
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Panel de Resultados (Derecha) -->
+                    <div class="md:col-span-3 p-8">
+                        <div id="intro-result" class="h-full flex flex-col justify-center items-center text-center text-slate-400">
+                            <i data-lucide="smile" class="w-16 h-16 mb-4 text-slate-300"></i>
+                            <p>Ingresa los datos para ver<br>el análisis de crecimiento.</p>
+                        </div>
+
+                        <div id="resultados" class="hidden space-y-6">
+                            <!-- IMC -->
+                            <div class="bg-blue-50 p-4 rounded-2xl border border-blue-100">
+                                <div class="flex justify-between items-center mb-2">
+                                    <h4 class="font-bold text-blue-800 flex items-center"><i data-lucide="activity" class="w-4 h-4 mr-2"></i> IMC (Índice Masa Corporal)</h4>
+                                    <span id="res-imc" class="text-2xl font-black text-blue-600">--</span>
+                                </div>
+                                <p class="text-xs text-blue-600/80 bg-blue-100 p-2 rounded-lg">
+                                    Nota: En niños, el IMC debe compararse con tablas de percentiles (OMS/CDC).
+                                </p>
+                            </div>
+
+                            <!-- Relación Peso/Edad -->
+                            <div class="bg-green-50 p-4 rounded-2xl border border-green-100">
+                                <h4 class="font-bold text-green-800 mb-2 flex items-center"><i data-lucide="scale" class="w-4 h-4 mr-2"></i> Relación Peso / Edad</h4>
+                                <div class="flex justify-between items-end">
+                                    <div>
+                                        <p class="text-sm text-green-700">Peso Estimado (Ref):</p>
+                                        <p id="ref-peso" class="font-bold text-green-900">-- kg</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-sm text-green-700">Diferencia:</p>
+                                        <p id="dif-peso" class="font-bold text-lg">--</p>
+                                    </div>
+                                </div>
+                                <div class="w-full bg-green-200 h-2 rounded-full mt-3 overflow-hidden">
+                                    <div id="bar-peso" class="bg-green-500 h-full rounded-full" style="width: 50%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Relación Peso/Talla (Interpretada como Talla/Edad para referencia) -->
+                            <div class="bg-orange-50 p-4 rounded-2xl border border-orange-100">
+                                <h4 class="font-bold text-orange-800 mb-2 flex items-center"><i data-lucide="ruler" class="w-4 h-4 mr-2"></i> Relación Talla / Edad</h4>
+                                <div class="flex justify-between items-end">
+                                    <div>
+                                        <p class="text-sm text-orange-700">Estatura Estimada (Ref):</p>
+                                        <p id="ref-talla" class="font-bold text-orange-900">-- cm</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-sm text-orange-700">Diferencia:</p>
+                                        <p id="dif-talla" class="font-bold text-lg">--</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-yellow-50 p-3 rounded-xl border border-yellow-200 flex items-start">
+                                <i data-lucide="alert-circle" class="text-yellow-600 w-5 h-5 mr-2 shrink-0 mt-0.5"></i>
+                                <p class="text-xs text-yellow-800 font-semibold">
+                                    Importante: Estos valores son estimaciones basadas en fórmulas pediátricas estándar (Lejarraga/Orschanski). Un pediatra debe evaluar al niño usando curvas de crecimiento oficiales.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Consejos (Prevención) -->
+    <section id="prevencion" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-black text-indigo-900 mb-12">5 Pasos para un Peso Saludable</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="kid-card bg-indigo-50 p-8 rounded-3xl text-center">
+                    <div class="bg-white w-20 h-20 mx-auto rounded-full flex items-center justify-center shadow-md mb-6 text-indigo-500">
+                        <i data-lucide="glass-water" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-indigo-900 mb-3">Agua, no jugo</h3>
+                    <p class="text-slate-600">El azúcar líquida es el enemigo #1. Fomenta el consumo de agua natural como bebida principal.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="kid-card bg-orange-50 p-8 rounded-3xl text-center">
+                    <div class="bg-white w-20 h-20 mx-auto rounded-full flex items-center justify-center shadow-md mb-6 text-orange-500">
+                        <i data-lucide="bike" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-indigo-900 mb-3">1 Hora de Juego</h3>
+                    <p class="text-slate-600">Los niños necesitan moverse. No le llames "ejercicio", llámalo "jugar", "correr" o "bailar".</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="kid-card bg-green-50 p-8 rounded-3xl text-center">
+                    <div class="bg-white w-20 h-20 mx-auto rounded-full flex items-center justify-center shadow-md mb-6 text-green-500">
+                        <i data-lucide="utensils-crossed" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-indigo-900 mb-3">Plato Arcoíris</h3>
+                    <p class="text-slate-600">Intenta que en el plato haya al menos 3 colores diferentes de frutas o verduras.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-indigo-900 text-indigo-200 py-10">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="mb-4 font-bold text-white">CreciendoSano &copy; 2024</p>
+            <p class="text-sm opacity-60 max-w-2xl mx-auto">
+                Descargo de responsabilidad: Esta herramienta utiliza fórmulas de estimación antropométrica (Regla de Weech modificada). No reemplaza la consulta médica ni el uso de tablas de percentiles de la OMS o CDC por parte de un profesional de la salud.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function calcularInfantil() {
+            const edad = parseFloat(document.getElementById('edad').value);
+            const peso = parseFloat(document.getElementById('peso').value);
+            const talla = parseFloat(document.getElementById('talla').value); // en cm
+
+            if (!edad || !peso || !talla) {
+                alert("Por favor completa todos los campos.");
+                return;
+            }
+
+            if (edad < 2 || edad > 12) {
+                alert("Esta calculadora está optimizada para edades entre 2 y 12 años.");
+            }
+
+            // --- FÓRMULAS DE ESTIMACIÓN PEDIÁTRICA ---
+            
+            // 1. IMC (Índice de Masa Corporal)
+            // Fórmula: Peso (kg) / (Altura (m))^2
+            const tallaMetros = talla / 100;
+            const imc = (peso / (tallaMetros * tallaMetros)).toFixed(1);
+
+            // 2. Peso Esperado (Estimación por Edad - Fórmula de Weech o similares)
+            // Para 1-6 años: Edad * 2 + 8
+            // Para 7-12 años: Edad * 3 + 3 (Aprox)
+            // Usaremos una fórmula unificada aproximada: Edad * 2 + 8 (hasta los 5) y ajuste progresivo.
+            // Referencia simplificada:
+            let pesoEsperado = 0;
+            if (edad <= 5) {
+                pesoEsperado = (edad * 2) + 8; 
+            } else {
+                pesoEsperado = (edad * 3) + 3; // Fórmula aprox para escolares
+            }
+            
+            // 3. Talla Esperada (Estimación por Edad)
+            // Fórmula aprox: Edad * 6 + 77
+            const tallaEsperada = (edad * 6) + 77;
+
+            // --- MOSTRAR RESULTADOS ---
+            document.getElementById('intro-result').classList.add('hidden');
+            document.getElementById('resultados').classList.remove('hidden');
+
+            // Set IMC
+            document.getElementById('res-imc').innerText = imc;
+
+            // Set Peso
+            document.getElementById('ref-peso').innerText = pesoEsperado + " kg";
+            const difPeso = peso - pesoEsperado;
+            const difPesoText = difPeso > 0 ? `+${difPeso.toFixed(1)} kg` : `${difPeso.toFixed(1)} kg`;
+            const difPesoElement = document.getElementById('dif-peso');
+            difPesoElement.innerText = difPesoText;
+            
+            // Color lógica para peso
+            // Si el peso es > 20% del esperado, alerta.
+            const porcentajePeso = (peso / pesoEsperado) * 100;
+            let barWidth = porcentajePeso > 100 ? 100 : porcentajePeso;
+            if (porcentajePeso > 120) {
+                difPesoElement.className = "font-bold text-lg text-red-500";
+                document.getElementById('bar-peso').className = "bg-red-500 h-full rounded-full";
+            } else if (porcentajePeso < 85) {
+                difPesoElement.className = "font-bold text-lg text-yellow-500";
+                document.getElementById('bar-peso').className = "bg-yellow-400 h-full rounded-full";
+            } else {
+                difPesoElement.className = "font-bold text-lg text-green-600";
+                document.getElementById('bar-peso').className = "bg-green-500 h-full rounded-full";
+            }
+            document.getElementById('bar-peso').style.width = `${Math.min(porcentajePeso, 100)}%`;
+
+
+            // Set Talla
+            document.getElementById('ref-talla').innerText = tallaEsperada + " cm";
+            const difTalla = talla - tallaEsperada;
+            const difTallaText = difTalla > 0 ? `+${difTalla.toFixed(1)} cm` : `${difTalla.toFixed(1)} cm`;
+            document.getElementById('dif-talla').innerText = difTallaText;
+
+        }
+    </script>
+</body>
+</html>
